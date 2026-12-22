@@ -11,7 +11,22 @@ A Home Assistant custom component for FoxESS inverters using the FoxESS Cloud AP
 
 ## Installation
 
-### HACS (Recommended)
+### Marketplace (Recommended)
+
+HACS has been rebranded as the Marketplace and is built into Home Assistant
+from 2026.11. See the announcement,
+[HACS is now the Home Assistant Marketplace](https://frenck.dev/hacs-is-now-the-home-assistant-marketplace/).
+
+As an administrator:
+
+1. Go to Settings > Marketplace (on first use, accept the warning)
+2. Click "Add from link"
+3. Enter `https://github.com/paulannetts/foxess_hapa` and click "Add",
+   connecting your GitHub account if asked
+4. Open "FoxESS HAPA" from the list, click "Install", then "Install" again to confirm
+5. Restart Home Assistant if prompted
+
+#### Home Assistant older than 2026.11
 
 1. Open HACS in Home Assistant
 2. Click the menu (three dots) and select "Custom repositories"
