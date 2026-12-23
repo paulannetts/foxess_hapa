@@ -39,7 +39,7 @@ Tests live in `tests/` and run with pytest (`scripts/test`). They cover the sche
 
 Known gaps can be recorded as `xfail(strict=True)` tests linking to their GitHub issue in the `reason`; when one is fixed, its test starts passing and must have the marker removed.
 
-CI runs Ruff, pytest, hassfest and HACS validation on PRs to main. The Ruff and pytest jobs install with `uv sync --locked`, so they use exactly the versions in `uv.lock` and fail if it is out of date with `pyproject.toml` (run `uv lock` to fix).
+CI runs Ruff, pytest, hassfest and HACS validation (`hacs/action`; HACS itself is now called the [Marketplace](https://frenck.dev/hacs-is-now-the-home-assistant-marketplace/)) on PRs to main. The Ruff and pytest jobs install with `uv sync --locked`, so they use exactly the versions in `uv.lock` and fail if it is out of date with `pyproject.toml` (run `uv lock` to fix).
 
 ## Architecture
 
